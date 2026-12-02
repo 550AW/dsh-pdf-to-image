@@ -1,0 +1,50 @@
+{
+  "name": "pdf-to-image",
+  "version": "1.0.1",
+  "description": "Rasterize PDF pages to PNG images with the pdf_to_image tool.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/550AW/dsh-pdf-to-image.git"
+  },
+  "homepage": "https://github.com/550AW/dsh-pdf-to-image#readme",
+  "bugs": {
+    "url": "https://github.com/550AW/dsh-pdf-to-image/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "bundle"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@hyzyla/pdfium": "3.0.0",
+    "pngjs": "7.0.0"
+  },
+  "private": true
+}

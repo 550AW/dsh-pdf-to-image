@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="PDF to images">
+  <rect x="5" y="7" width="13.5" height="20" rx="2.5" fill="#E9F1FE" stroke="#3D7BF7" stroke-width="1.7"/>
+  <rect x="8" y="11.2" width="7" height="1.6" rx="0.8" fill="#8FB3F2"/>
+  <rect x="8" y="14.9" width="5" height="1.6" rx="0.8" fill="#8FB3F2"/>
+  <rect x="15.5" y="13.5" width="15.5" height="14.5" rx="2.6" fill="#3D7BF7"/>
+  <circle cx="20" cy="18" r="1.7" fill="#FFFFFF"/>
+  <path d="M17 26.5 21.6 21 24.4 24.2 26.2 22.2 29.6 26.5 Z" fill="#FFFFFF"/>
+</svg>

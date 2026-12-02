@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A PDF document becoming three PNG page images">
+  <rect x="78" y="48" width="140" height="190" rx="8" fill="#F2F6FD" stroke="#9FB4D4" stroke-width="2"/>
+  <path d="M196 48H218V70Z" fill="#D7E3F5"/>
+  <rect x="92" y="78" width="110" height="9" rx="4.5" fill="#7E9CC9"/>
+  <rect x="92" y="100" width="112" height="5" rx="2.5" fill="#C9D6E8"/>
+  <rect x="92" y="116" width="96" height="5" rx="2.5" fill="#C9D6E8"/>
+  <rect x="92" y="132" width="108" height="5" rx="2.5" fill="#C9D6E8"/>
+  <rect x="92" y="148" width="70" height="5" rx="2.5" fill="#C9D6E8"/>
+  <rect x="92" y="184" width="112" height="32" rx="4" fill="#E4ECF9"/>
+  <circle cx="106" cy="196" r="5" fill="#E8734A"/>
+  <path d="M96 212 112 196 122 205 128 200 140 212Z" fill="#9FB4D4"/>
+  <path d="M242 150H300" stroke="#3D7BF7" stroke-width="6" stroke-linecap="round"/>
+  <path d="M300 136 318 150 300 164Z" fill="#3D7BF7"/>
+  <rect x="414" y="118" width="150" height="105" rx="8" fill="#EDF3FE" stroke="#B9CCE9" stroke-width="2"/>
+  <rect x="396" y="100" width="150" height="105" rx="8" fill="#F7FAFF" stroke="#A8C0E4" stroke-width="2"/>
+  <rect x="360" y="80" width="150" height="105" rx="8" fill="#FFFFFF" stroke="#3D7BF7" stroke-width="2.5"/>
+  <circle cx="390" cy="110" r="8" fill="#E8734A"/>
+  <path d="M372 170 400 132 420 155 432 143 448 170Z" fill="#5B8FE8"/>
+  <rect x="372" y="173" width="60" height="4" rx="2" fill="#C9D6E8"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PDF to images",
+    "description": "Adds the pdf_to_image tool to every session: it rasterizes PDF pages to PNG files with a bundled PDF engine, one file per selected page, at 24–600 DPI, and returns the absolute paths. Pages can be picked as a range such as \"1-3,7\", and preview attaches up to four rendered pages to the tool result when the current model accepts images. Output defaults beside the PDF as <name>-pages and must stay inside a directory the session's file policy allows writing to. Limits: PNG only, PDFs up to 256 MiB, 200 pages per call, 40 MP per page, no encrypted PDFs; text becomes pixels, so the files carry no selectable text. Turning the plugin off removes the tool and keeps the files it already wrote.",
+    "detail": "docs/DETAIL.md"
+  }
+}

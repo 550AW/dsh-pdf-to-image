@@ -1,0 +1,3 @@
+- insert:
+    - id: pdf-to-image
+      name: 'pdf-to-image'
